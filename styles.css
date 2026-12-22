@@ -389,7 +389,8 @@ textarea:focus-visible {
   box-shadow: var(--shadow-dark-card);
 }
 
-.section-banded .card {
+.section-banded .card,
+.section-banded .direct-box {
   background-color: var(--color-canvas);
 }
 

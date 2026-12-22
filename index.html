@@ -3,7 +3,8 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <meta name="description" content="Wolbert Systems builds private, in-house local AI systems for real-world operations — books, shop parts, dispatch, and margins verified mechanically to the penny." />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'self';" />
+  <meta name="description" content="Wolbert Systems builds actual on-premise AI hardware and governed local software for real-world operations — books, shop parts, dispatch, and margins verified mechanically to the penny." />
   <title>Wolbert Systems — Sovereign Local AI for Real Operations</title>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%230c1018'/%3E%3Crect x='4' y='4' width='56' height='56' rx='10' fill='none' stroke='%23e0b85c' stroke-width='3'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='monospace' font-weight='700' font-size='26' fill='%23e0b85c'%3EWS%3C/text%3E%3C/svg%3E" />
   <link rel="stylesheet" href="./tokens.css" />
@@ -20,6 +21,7 @@
       </a>
       <nav class="header-nav" aria-label="Primary">
         <a class="nav-link" href="#systems">Systems</a>
+        <a class="nav-link" href="#hardware">Hardware</a>
         <a class="nav-link" href="#engagements">Engagements</a>
         <a class="btn btn-primary btn-sm" href="#intake">Request Audit</a>
       </nav>
@@ -33,8 +35,8 @@
           <p class="eyebrow">SOUTHERN ALBERTA · LOCAL-FIRST SYSTEMS · BOUNDS THAT HOLD</p>
           <h1>They design the work. <em>We bind the agent.</em></h1>
           <p class="lede">
-            Private, in-house AI systems running on a dedicated box inside your own office —
-            books, parts, dispatch, and margins checked mechanically to the penny so your
+            Custom on-premise AI hardware and governed local software built for your own office —
+            books, shop parts, dispatch, and margins verified mechanically to the penny so your
             operational data never touches the cloud.
           </p>
           <div class="hero-actions">
@@ -137,7 +139,65 @@
       </div>
     </section>
 
-    <section id="engagements" class="section section-banded">
+    <section id="hardware" class="section section-banded">
+      <div class="shell">
+        <div class="section-head">
+          <p class="eyebrow">LOCAL HARDWARE · IRON YOU OWN AND DEPRECIATE</p>
+          <h2>Actual on-premise machines, pre-loaded and wired in</h2>
+          <p class="section-sub">
+            No rented cloud GPUs and no per-token surprises. We spec, harden, benchmark, and install
+            dedicated local compute boxes right inside your office or shop — configured with read-only
+            tunnels to your existing accounting and dispatch files.
+          </p>
+        </div>
+
+        <div class="tiers-grid">
+          <article class="card">
+            <div class="card-meta">
+              <span class="mono-code">WS · HW 01</span>
+              <span class="card-tag">COMPACT DESK BOX</span>
+            </div>
+            <h3>WS-Desk</h3>
+            <p class="tier-price">Office Bookkeeping &amp; Voice</p>
+            <ul class="tier-list">
+              <li>Silent Apple Silicon unified-memory box (Mac Mini / Mac Studio class)</li>
+              <li>Overhead Desk-Eye camera + offline voice mic calibrated on site</li>
+              <li>Built for single-desk bills, statements, GST &amp; daily dispatch</li>
+            </ul>
+          </article>
+
+          <article class="card tier-featured">
+            <div class="card-meta">
+              <span class="mono-code">WS · HW 02</span>
+              <span class="card-tag">MULTI-SEAT CREW RIG</span>
+            </div>
+            <h3>WS-Workstation</h3>
+            <p class="tier-price">Shop, Fleet &amp; Dispatch Server</p>
+            <ul class="tier-list">
+              <li>Dedicated local GPU workstation (DGX Spark / high-VRAM RTX class)</li>
+              <li>Serves 5–20 crew phones, shop iPads, and dispatch screens over LAN</li>
+              <li>Runs fast local 30B+ reasoning &amp; vision models with zero internet dependency</li>
+            </ul>
+          </article>
+
+          <article class="card">
+            <div class="card-meta">
+              <span class="mono-code">WS · HW 03</span>
+              <span class="card-tag">MULTI-SITE FOUNDRY</span>
+            </div>
+            <h3>WS-Rack</h3>
+            <p class="tier-price">Private Specialist Node</p>
+            <ul class="tier-list">
+              <li>Dedicated on-prem multi-GPU / high-memory inference &amp; tuning node</li>
+              <li>Key-only WireGuard read-only tunnels across offices, yards &amp; books</li>
+              <li>Trains private specialist adapters strictly on your own multi-year history</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="engagements" class="section">
       <div class="shell">
         <div class="section-head">
           <p class="eyebrow">ENGAGEMENT MENU · START SMALL, PROVE ROI</p>
@@ -167,10 +227,10 @@
               <span class="mono-code">TIER 02</span>
               <span class="card-tag">MOST COMMON</span>
             </div>
-            <h3>Turnkey Local Appliance</h3>
+            <h3>Turnkey Hardware + Software</h3>
             <p class="tier-price tabular">$7,500 – $15,000 CAD</p>
             <ul class="tier-list">
-              <li>Dedicated Mac Studio or local GPU box configured in your office</li>
+              <li>Dedicated WS-Desk or WS-Workstation built and installed on-site</li>
               <li>Pre-loaded Desk-Eye, Shop OS, or custom sheet/dispatch stack</li>
               <li>Zero cloud dependency + optional monthly tuning &amp; support</li>
             </ul>
@@ -184,7 +244,7 @@
             <h3>Multi-Desk Sovereign OS</h3>
             <p class="tier-price tabular">$15,000+ CAD · Custom</p>
             <ul class="tier-list">
-              <li>Connected books, shop, dispatch, and margin desks across sites</li>
+              <li>Connected WS-Rack / multi-site books, shop, dispatch &amp; margin desks</li>
               <li>Private specialist models tuned on your own multi-year history</li>
               <li>Hard custody boundaries, read-only tunnels, and audit trails</li>
             </ul>
@@ -193,7 +253,7 @@
       </div>
     </section>
 
-    <section id="intake" class="section">
+    <section id="intake" class="section section-banded">
       <div class="shell intake-layout">
         <div class="intake-intro">
           <p class="eyebrow">5-QUESTION QUALIFYING AUDIT · 2 MINUTES</p>
@@ -251,9 +311,9 @@
                 <span class="radio-dot" aria-hidden="true"></span>
                 <span>Dispatch sheets &amp; margin clarity</span>
               </button>
-              <button type="button" class="option-tile" role="radio" aria-checked="false" data-group="outcome" data-value="Dedicated local AI hardware box for our team">
+              <button type="button" class="option-tile" role="radio" aria-checked="false" data-group="outcome" data-value="Turnkey local AI hardware box (WS-Desk / Workstation / Rack)">
                 <span class="radio-dot" aria-hidden="true"></span>
-                <span>Dedicated local AI box in-office</span>
+                <span>Turnkey local AI hardware box</span>
               </button>
             </div>
           </fieldset>
