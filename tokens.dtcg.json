@@ -1,0 +1,257 @@
+{
+  "$schema": "https://tr.designtokens.org/format/",
+  "$description": "Wolbert Systems (WS) W3C DTCG tokens in perceptually uniform OKLCH — deep steel-obsidian dark surfaces with warm brass-gold accent.",
+  "color": {
+    "dark": {
+      "canvas": {
+        "$value": "oklch(0.142 0.011 252)",
+        "$type": "color",
+        "$description": "Base steel-obsidian canvas"
+      },
+      "surface": {
+        "$value": "oklch(0.182 0.013 252)",
+        "$type": "color",
+        "$description": "Elevation 1: primary panels and bound frames"
+      },
+      "elevated": {
+        "$value": "oklch(0.226 0.014 252)",
+        "$type": "color",
+        "$description": "Elevation 2: interactive option tiles and inputs"
+      },
+      "overlay": {
+        "$value": "oklch(0.268 0.015 252)",
+        "$type": "color",
+        "$description": "Elevation 3: active/selected tiles and confirmation panels"
+      },
+      "border-subtle": {
+        "$value": "oklch(0.92 0.012 240 / 0.11)",
+        "$type": "color",
+        "$description": "Hairline architectural divider"
+      },
+      "border-control": {
+        "$value": "oklch(0.62 0.018 245)",
+        "$type": "color",
+        "$description": "Interactive control boundary (>= 3:1 WCAG 1.4.11 against surface)"
+      },
+      "text-primary": {
+        "$value": "oklch(0.942 0.008 240)",
+        "$type": "color",
+        "$description": "Crisp primary paper-white ink (>= 13:1 on canvas)"
+      },
+      "text-secondary": {
+        "$value": "oklch(0.768 0.016 245)",
+        "$type": "color",
+        "$description": "Secondary steel ink (>= 6.5:1 on elevated)"
+      },
+      "accent": {
+        "$value": "oklch(0.815 0.132 82)",
+        "$type": "color",
+        "$description": "Primary brand accent — warm brass-gold (WS mark & primary CTA)"
+      },
+      "accent-hover": {
+        "$value": "oklch(0.860 0.135 82)",
+        "$type": "color",
+        "$description": "Hover state for brass-gold accent"
+      },
+      "on-accent": {
+        "$value": "oklch(0.152 0.014 252)",
+        "$type": "color",
+        "$description": "Deep obsidian ink on brass-gold CTA (>= 10:1)"
+      },
+      "ok": {
+        "$value": "oklch(0.765 0.135 155)",
+        "$type": "color",
+        "$description": "Verified / positive state"
+      },
+      "ok-surface": {
+        "$value": "oklch(0.235 0.042 155)",
+        "$type": "color",
+        "$description": "Verified banner background"
+      },
+      "warn": {
+        "$value": "oklch(0.80 0.14 70)",
+        "$type": "color",
+        "$description": "Caution state"
+      },
+      "warn-surface": {
+        "$value": "oklch(0.25 0.05 70)",
+        "$type": "color",
+        "$description": "Caution background"
+      },
+      "danger": {
+        "$value": "oklch(0.56 0.195 28)",
+        "$type": "color",
+        "$description": "Refusal / validation error fill"
+      },
+      "danger-hover": {
+        "$value": "oklch(0.50 0.195 28)",
+        "$type": "color",
+        "$description": "Error hover fill"
+      },
+      "on-danger": {
+        "$value": "oklch(0.98 0.005 28)",
+        "$type": "color",
+        "$description": "Ink on danger fill"
+      },
+      "danger-surface": {
+        "$value": "oklch(0.24 0.06 28)",
+        "$type": "color",
+        "$description": "Subtle error banner surface"
+      },
+      "danger-text": {
+        "$value": "oklch(0.90 0.065 28)",
+        "$type": "color",
+        "$description": "Readable error text on danger-surface"
+      }
+    },
+    "light": {
+      "canvas": {
+        "$value": "oklch(0.980 0.005 85)",
+        "$type": "color",
+        "$description": "Warm light canvas"
+      },
+      "surface": {
+        "$value": "oklch(1 0 0)",
+        "$type": "color",
+        "$description": "Clean card surface"
+      },
+      "elevated": {
+        "$value": "oklch(0.952 0.007 85)",
+        "$type": "color",
+        "$description": "Inset control surface"
+      },
+      "overlay": {
+        "$value": "oklch(1 0 0)",
+        "$type": "color",
+        "$description": "Overlay surface"
+      },
+      "border-subtle": {
+        "$value": "oklch(0.20 0.012 250 / 0.12)",
+        "$type": "color",
+        "$description": "Hairline divider in light mode"
+      },
+      "border-control": {
+        "$value": "oklch(0.48 0.015 250)",
+        "$type": "color",
+        "$description": "Control border in light mode"
+      },
+      "text-primary": {
+        "$value": "oklch(0.18 0.014 252)",
+        "$type": "color",
+        "$description": "Primary ink in light mode"
+      },
+      "text-secondary": {
+        "$value": "oklch(0.42 0.016 250)",
+        "$type": "color",
+        "$description": "Secondary ink in light mode"
+      },
+      "accent": {
+        "$value": "oklch(0.45 0.11 76)",
+        "$type": "color",
+        "$description": "Deep bronze-gold accent in light mode"
+      },
+      "accent-hover": {
+        "$value": "oklch(0.39 0.11 76)",
+        "$type": "color",
+        "$description": "Hover bronze-gold in light mode"
+      },
+      "on-accent": {
+        "$value": "oklch(0.99 0.004 85)",
+        "$type": "color",
+        "$description": "Light ink on bronze-gold"
+      },
+      "ok": {
+        "$value": "oklch(0.44 0.125 155)",
+        "$type": "color",
+        "$description": "Light-mode ok ink"
+      },
+      "ok-surface": {
+        "$value": "oklch(0.94 0.03 155)",
+        "$type": "color",
+        "$description": "Light-mode ok surface"
+      },
+      "warn": {
+        "$value": "oklch(0.48 0.125 70)",
+        "$type": "color",
+        "$description": "Light-mode warn ink"
+      },
+      "warn-surface": {
+        "$value": "oklch(0.95 0.04 75)",
+        "$type": "color",
+        "$description": "Light-mode warn surface"
+      },
+      "danger": {
+        "$value": "oklch(0.50 0.195 28)",
+        "$type": "color",
+        "$description": "Light-mode danger fill"
+      },
+      "danger-hover": {
+        "$value": "oklch(0.44 0.195 28)",
+        "$type": "color",
+        "$description": "Light-mode danger hover"
+      },
+      "on-danger": {
+        "$value": "oklch(0.99 0.004 28)",
+        "$type": "color",
+        "$description": "Light ink on danger"
+      },
+      "danger-surface": {
+        "$value": "oklch(0.95 0.03 28)",
+        "$type": "color",
+        "$description": "Light-mode error banner"
+      },
+      "danger-text": {
+        "$value": "oklch(0.40 0.16 28)",
+        "$type": "color",
+        "$description": "Light-mode error ink"
+      }
+    }
+  },
+  "typography": {
+    "font-serif": {
+      "$value": "\"Iowan Old Style\", \"Palatino Linotype\", Palatino, Georgia, serif",
+      "$type": "fontFamily"
+    },
+    "font-sans": {
+      "$value": "-apple-system, BlinkMacSystemFont, \"SF Pro Text\", \"Segoe UI\", system-ui, sans-serif",
+      "$type": "fontFamily"
+    },
+    "font-mono": {
+      "$value": "\"IBM Plex Mono\", \"SF Mono\", ui-monospace, SFMono-Regular, Menlo, monospace",
+      "$type": "fontFamily"
+    },
+    "size-xs": { "$value": "0.8125rem", "$type": "dimension" },
+    "size-sm": { "$value": "0.875rem", "$type": "dimension" },
+    "size-base": { "$value": "1rem", "$type": "dimension" },
+    "size-lg": { "$value": "1.125rem", "$type": "dimension" },
+    "size-xl": { "$value": "1.375rem", "$type": "dimension" },
+    "size-2xl": { "$value": "2rem", "$type": "dimension" },
+    "size-hero": { "$value": "clamp(2.25rem, 4.6vw, 3.65rem)", "$type": "dimension" },
+    "measure-prose": { "$value": "64ch", "$type": "dimension" }
+  },
+  "space": {
+    "1": { "$value": "4px", "$type": "dimension" },
+    "2": { "$value": "8px", "$type": "dimension" },
+    "3": { "$value": "12px", "$type": "dimension" },
+    "4": { "$value": "16px", "$type": "dimension" },
+    "5": { "$value": "20px", "$type": "dimension" },
+    "6": { "$value": "24px", "$type": "dimension" },
+    "8": { "$value": "32px", "$type": "dimension" },
+    "12": { "$value": "48px", "$type": "dimension" },
+    "16": { "$value": "64px", "$type": "dimension" }
+  },
+  "radius": {
+    "inner": { "$value": "8px", "$type": "dimension", "$description": "Nested control radius" },
+    "card": { "$value": "16px", "$type": "dimension", "$description": "Concentric outer card radius (inner 8px + 8px/24px optical pair)" },
+    "pill": { "$value": "9999px", "$type": "dimension" }
+  },
+  "motion": {
+    "duration-micro": { "$value": "110ms", "$type": "duration" },
+    "duration-base": { "$value": "170ms", "$type": "duration" },
+    "ease-out": { "$value": "cubic-bezier(0.22, 1, 0.36, 1)", "$type": "cubicBezier" }
+  },
+  "shadow": {
+    "dark-card": { "$value": "0 1px 2px oklch(0 0 0 / 0.38), 0 12px 32px oklch(0 0 0 / 0.24)", "$type": "shadow" },
+    "light-card": { "$value": "0 1px 2px oklch(0 0 0 / 0.05), 0 8px 24px oklch(0 0 0 / 0.06)", "$type": "shadow" }
+  }
+}
