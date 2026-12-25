@@ -357,6 +357,7 @@ textarea:focus-visible {
   font-size: var(--text-sm);
   font-weight: 600;
   color: var(--color-text-primary);
+  text-align: right;
 }
 
 .spec-note {
@@ -702,7 +703,7 @@ textarea::placeholder {
   .hero-grid,
   .tiers-grid,
   .intake-layout {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .hero {
@@ -736,6 +737,22 @@ textarea::placeholder {
 
   .hero-actions .btn {
     width: 100%;
+  }
+
+  .spec-panel {
+    padding: var(--space-4);
+  }
+
+  .spec-row {
+    flex-wrap: wrap;
+    gap: var(--space-3);
+    row-gap: var(--space-1);
+  }
+
+  .spec-row dt,
+  .spec-row dd {
+    font-size: var(--text-xs);
+    white-space: nowrap;
   }
 }
 
